@@ -3,9 +3,13 @@ Creat - 创意工具箱
 一个简单实用的 Python 创意工具集合
 """
 
+import sys
 import random
 import string
 import time
+
+# 修复 Windows GBK 终端 emoji 编码问题
+sys.stdout.reconfigure(encoding="utf-8")
 
 
 def random_color():
