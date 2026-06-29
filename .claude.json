@@ -1,0 +1,45 @@
+{
+  "numStartups": 1,
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://api.deepseek.com/anthropic",
+    "ANTHROPIC_AUTH_TOKEN": "sk-78b3a2304ef04e58b7a90148f10dc099",
+    "ANTHROPIC_MODEL": "deepseek-v4-pro",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "deepseek-v4-pro",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "deepseek-v4-pro",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "deepseek-v4-pro",
+    "CLAUDE_CODE_SUBAGENT_MODEL": "deepseek-v4-pro"
+  },
+  "tipsHistory": {
+    "new-user-warmup": 1
+  },
+  "firstStartTime": "2026-06-29T12:02:23.742Z",
+  "machineID": "0a688f37ea4687b9201c91a296f453293d4938a8a93c514b6d2746c0acb049ab",
+  "opusProMigrationComplete": true,
+  "sonnet1m45MigrationComplete": true,
+  "seenNotifications": {},
+  "migrationVersion": 13,
+  "userID": "16ec11a71822e5475d062b00488ecd7824d9feafdd45b82a7da1ca0221cd8547",
+  "hasCompletedOnboarding": true,
+  "lastOnboardingVersion": "2.1.195",
+  "projects": {
+    "C:/Users/Admin/Desktop/creat": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": true,
+      "projectOnboardingSeenCount": 1,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "lastGracefulShutdown": false,
+      "lastVersionBase": "2.1.195"
+    }
+  },
+  "lastReleaseNotesSeen": "2.1.195",
+  "officialMarketplaceAutoInstallAttempted": true,
+  "officialMarketplaceAutoInstalled": true,
+  "tipLifetimeShownCounts": {
+    "new-user-warmup": 1
+  }
+}
